@@ -21,7 +21,7 @@
 - Link will go here...
 
  ## Final Discussion Question:
- ### "If AI can outperform healthcare professionals in certain diagnistic assessments but can also provide incorrect recommendations, how much responsibility should we give it in patient care?"
+ ### "If AI can outperform healthcare professionals in certain diagnostic assessments but can also provide incorrect recommendations, how much responsibility should we give it in patient care?"
 
  ## AI Evaluation Files 
  ### Linka go here 
