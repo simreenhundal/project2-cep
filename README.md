@@ -18,7 +18,7 @@
 - **Takeaway:** AI's value depends on design and human judgment, and clinicians stay responsible.
 
 ## YouTube Video 
-- Link will go here...
+https://www.youtube.com/watch?v=h5o7i9yFEVA
 
  ## Final Discussion Question:
  ### "If AI can outperform healthcare professionals in certain diagnostic assessments but can also provide incorrect recommendations, how much responsibility should we give it in patient care?"
