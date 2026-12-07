@@ -24,7 +24,8 @@ https://www.youtube.com/watch?v=h5o7i9yFEVA
  ### "If AI can outperform healthcare professionals in certain diagnostic assessments but can also provide incorrect recommendations, how much responsibility should we give it in patient care?"
 
  ## AI Evaluation Files 
- ### Linka go here 
+[AI Model 1](https://github.com/simreenhundal/project2-cep/blob/main/ai-evaluation/ai-model-1.md)
+[AI Model 2](https://github.com/simreenhundal/project2-cep/blob/main/ai-evaluation/ai-model-2.md)
 
  ## References & Sources
 
