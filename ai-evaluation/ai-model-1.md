@@ -205,5 +205,3 @@ Compared with your previous project, you've corrected several of Wong's major co
 
 **Don't panic about the provisional 47%.** Half of the sample rubric concerns the evaluations and reflection, which you're completing right now.
 
-One final thing: Wong requires your group's actual written grading prompt to be saved alongside each response. Your request in this chat was a short instruction referencing our previous work. For the strongest submission, finalize your group's detailed prompt with the rubric, then submit that identical prompt to both ChatGPT and Claude so you have a fair, documented comparison.
-
