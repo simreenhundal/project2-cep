@@ -26,7 +26,7 @@ The main improvements were to make each speaker's participation more identifiabl
 
 ### A2. AI Model 2 — Summary
 
-We used Claude (Anthropic) on December 7, 2026. The exact model version was not specified in the feedback we received. Unlike ChatGPT, Claude could not access the GitHub repository because its requests were rate-limited, and it could not retrieve the YouTube presentation. It reviewed the grading prompt and searched for the academic studies instead.
+We used Claude Sonnet 5.5 (Anthropic) on December 7, 2026. Unlike ChatGPT, Claude could not access the GitHub repository because its requests were rate-limited, and it could not retrieve the YouTube presentation. Instead, it evaluated the grading prompt and independently searched for the academic studies referenced in our project.
 
 | Category | Suggested Score |
 | --- | ---: |
