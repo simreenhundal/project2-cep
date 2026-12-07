@@ -24,7 +24,7 @@ of our course grade.
 Please review the project at these links and grade it using the rubric below.
 
 GitHub repository: https://github.com/simreenhundal/project2-cep 
-YouTube video (public): [PASTE LINK HERE]
+YouTube video (public): [https://www.youtube.com/watch?v=h5o7i9yFEVA]
 
 Before grading, tell me which of these you could actually open and view 
 (the repo files, the video itself, the README). If you cannot watch the 
