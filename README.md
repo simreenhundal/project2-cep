@@ -21,7 +21,7 @@
 - Link will go here...
 
  ## Final Discussion Question:
- ### "Is AI a second opinion or a second risk?"
+ ### "If AI can outperform healthcare professionals in certain diagnistic assessments but can also provide incorrect recommendations, how much responsibility should we give it in patient care?"
 
  ## AI Evaluation Files 
  ### Linka go here 
