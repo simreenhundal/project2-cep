@@ -26,5 +26,14 @@
  ## AI Evaluation Files 
  ### Linka go here 
 
- ## References & Sources 
- ### Those go here 
+ ## References & Sources
+
+1. **Agweyu et al. (2026).** Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. *Nature Medicine, 32*, 3032–3039. [Read article](https://doi.org/10.1038/s41591-026-04503-6)
+
+2. **Everett et al. (2026).** From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis. *npj Digital Medicine, 9*, 409. [Read article](https://doi.org/10.1038/s41746-026-02545-1)
+
+3. **Goh et al. (2024).** Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. *JAMA Network Open, 7*(10), e2440969. [Read article](https://doi.org/10.1001/jamanetworkopen.2024.40969)
+
+4. **Qazi et al. (2026).** Automation Bias in Large Language Model–Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial. *NEJM AI, 3*(5). [Read article](https://doi.org/10.1056/AIoa2501001)
+
+For detailed research findings and source analysis, see [SOURCES.md](./SOURCES.md).
