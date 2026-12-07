@@ -9,18 +9,64 @@
 - **Video:** https://www.youtube.com/watch?v=h5o7i9yFEVA
 
 ## Prompt Used
+```
+You are a college instructor grading a group project for an introductory 
+programming course at Seneca Polytechnic (Essential Tools for Programmers). 
+The students are first-year computer programming students, and the audience 
+for their video is their classmates.
 
-The following is the actual request from the conversation:
+Our group of four students researched a recent AI current event: "Artificial 
+Intelligence in Healthcare: A Second Opinion or a Second Risk?" We built a 
+2:30-3:00 minute YouTube presentation based on four randomized trials 
+(Goh 2024, Qazi 2026, Everett 2026, Agweyu 2026). The project is worth 10% 
+of our course grade.
 
-> toby can you do the chatgpt part? https://github.com/simreenhundal/project2-cep and the link is there
->
-> thats our video too
+Please review the project at these links and grade it using the rubric below.
 
-The user attached the video, then provided the corrected video file (`CEP146-AI-In-Healthcare_Project2.mp4`) with the follow-up:
+GitHub repository: https://github.com/simreenhundal/project2-cep 
+YouTube video (public): [PASTE LINK HERE]
 
-> sorry i uploaded the wrong video!
+Before grading, tell me which of these you could actually open and view 
+(the repo files, the video itself, the README). If you cannot watch the 
+video, say so and grade it only from what you can see instead of guessing.
 
-**Context:** The earlier conversation included Wong's Project 2 instructions and the four-category sample AI rubric (25 points each). The evaluation below uses that rubric. A detailed group-written prompt was not submitted verbatim at this stage.
+Grading rubric (each category is worth 25 points, total 100):
+
+1. Content & Presentation (25): Is the topic recent (last 6-12 months)? Is 
+2.    the information accurate and explained in simple, clear language? Is the 
+3.    video organized and within 2:30-3:00? Does the group explain why the 
+4.    topic matters to society? Does the video end with a thoughtful discussion 
+5.    question? Do all team members participate?
+
+2. GitHub Collaboration (25): Is the repo organized? Did all members make 
+3.    commits? Are Issues, branches and pull requests used? Does the README 
+4.    include team names, topic summary, YouTube link, discussion question and 
+5.    sources? Is the Discussion board used?
+
+3. AI Evaluation Setup (25): Two different AI models, full prompts saved, 
+4.    rubric included in the prompt, responses saved, prompt specific and 
+5.    thoughtful.
+
+4. Reflection Quality (25): Both AI results summarized and compared, an 
+5.    honest opinion about the grade, and specific examples of AI helping or 
+6.    not helping with research.
+
+Important: categories 3 and 4 depend on files we finish after this 
+evaluation (the saved responses and reflection.md). Please give a 
+provisional score for those two, and explain what you based it on.
+
+Please give me:
+- A score out of 25 for each category, and a total out of 100
+- 2-3 specific strengths, citing evidence from the repo or video
+- 2-3 specific areas to improve
+- Whether our claims about the four studies seem accurate, and anything 
+-   that looks overstated or unclear
+- Whether our discussion question is strong enough, and how to improve it
+- Any other comments you think are useful
+
+Please be honest and specific. A fair, critical grade is more useful to us 
+than a generous one.
+```
 
 ## Full AI Response — Formal Evaluation
 
